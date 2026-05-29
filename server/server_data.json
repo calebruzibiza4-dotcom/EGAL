@@ -1,0 +1,116 @@
+{
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password_hash": "$2a$10$DVyowus2QIZz2keubr8WDOOEIF3PfisJm/tYG81hvLxyQLRy4CFfS",
+      "email": "admin@equalsupport.local",
+      "active": 1,
+      "created_at": "2026-05-19T17:17:35.102Z"
+    }
+  ],
+  "reports": [
+    {
+      "id": 1,
+      "tracking_code": "NCZH0B5E45UO",
+      "reporter_name": "fdb",
+      "location": "Kigali",
+      "description": "m,knkdscvd vjkbvjbjvkbfjkvbfjkdbvjkfbvjkfbvjdfbjkvbdfkjkvbf",
+      "evidence_url": "/uploads/1779263730512-395684895-app.jpg",
+      "status": "Resolved",
+      "is_anonymous": 1,
+      "submitted_ip": "::1",
+      "submitted_at": "2026-05-20T07:55:30.517Z",
+      "updated_at": "2026-05-25T06:36:49.317Z"
+    },
+    {
+      "id": 2,
+      "tracking_code": "Q9PFL0DIDHU7",
+      "reporter_name": "Test User",
+      "location": "Test City",
+      "description": "This is a test report that is long enough to pass validation.",
+      "evidence_url": null,
+      "status": "Resolved",
+      "is_anonymous": 1,
+      "submitted_ip": "::ffff:127.0.0.1",
+      "submitted_at": "2026-05-20T07:56:55.617Z",
+      "updated_at": "2026-05-20T07:57:52.225Z"
+    },
+    {
+      "id": 3,
+      "tracking_code": "TH6GOZ88RX1A",
+      "reporter_name": "Josh",
+      "location": "Kigali Kicukiro",
+      "description": "bjfhrhfiorhfirhohihiohihhihoih",
+      "evidence_url": "/uploads/1779300105287-709996693-3.jpg",
+      "status": "Pending",
+      "is_anonymous": 1,
+      "submitted_ip": "::1",
+      "submitted_at": "2026-05-20T18:01:45.298Z",
+      "updated_at": "2026-05-20T18:01:45.298Z"
+    },
+    {
+      "id": 4,
+      "tracking_code": "P0SIQDHZJ9NP",
+      "reporter_name": "B BB",
+      "location": "VUFYUFUY",
+      "description": "VUYUDUDDUDUDDD5DTYDTYDTYDTYDDCYDCRDRDYD",
+      "evidence_url": "/uploads/1779690967951-729973484-hello.jpg",
+      "status": "Under Review",
+      "is_anonymous": 1,
+      "submitted_ip": "::1",
+      "submitted_at": "2026-05-25T06:36:07.964Z",
+      "updated_at": "2026-05-25T06:37:30.969Z"
+    }
+  ],
+  "resources": [],
+  "report_notes": [],
+  "report_attachments": [],
+  "report_status_history": [
+    {
+      "id": 1,
+      "report_id": 1,
+      "old_status": "Pending",
+      "new_status": "Under Review",
+      "changed_by": 1,
+      "changed_at": "2026-05-20T07:56:44.500Z",
+      "reason": null
+    },
+    {
+      "id": 2,
+      "report_id": 2,
+      "old_status": "Pending",
+      "new_status": "Resolved",
+      "changed_by": 1,
+      "changed_at": "2026-05-20T07:57:52.225Z",
+      "reason": null
+    },
+    {
+      "id": 3,
+      "report_id": 1,
+      "old_status": "Under Review",
+      "new_status": "Pending",
+      "changed_by": 1,
+      "changed_at": "2026-05-25T06:36:33.531Z",
+      "reason": null
+    },
+    {
+      "id": 4,
+      "report_id": 1,
+      "old_status": "Pending",
+      "new_status": "Resolved",
+      "changed_by": 1,
+      "changed_at": "2026-05-25T06:36:49.317Z",
+      "reason": null
+    },
+    {
+      "id": 5,
+      "report_id": 4,
+      "old_status": "Pending",
+      "new_status": "Under Review",
+      "changed_by": 1,
+      "changed_at": "2026-05-25T06:37:30.969Z",
+      "reason": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Dependency directories
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Uploads and build artifacts
+/uploads
+server/uploads/
+**/uploads/
+/dist
+/build
+
+# Editor and tool files
+*.log
+.DS_Store
+/.vercel
+/.idea
+/.vscode
