@@ -3,6 +3,9 @@ node_modules/
 client/node_modules/
 server/node_modules/
 
+# Ignore nested git metadata for the server repo
+server/.git/
+
 # Environment files
 .env
 .env.local
