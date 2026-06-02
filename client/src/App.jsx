@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { Routes, Route, NavLink } from 'react-router-dom';
 import Home from './pages/Home';
 import ReportForm from './pages/ReportForm';
@@ -8,6 +9,8 @@ import AdminDashboard from './pages/AdminDashboard';
 import Analytics from './pages/Analytics';
 
 function App() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
     <div className="app-shell">
       <header className="app-header">
@@ -18,12 +21,34 @@ function App() {
             <p>Secure reporting for equality and justice.</p>
           </div>
         </div>
-        <nav className="site-nav">
-          <NavLink to="/" end>Home</NavLink>
-          <NavLink to="/report">Report</NavLink>
-          <NavLink to="/reports">Cases</NavLink>
-          <NavLink to="/help">Help</NavLink>
-          <NavLink to="/admin/login">Portal</NavLink>
+
+        <button
+          className={`nav-toggle ${menuOpen ? 'open' : ''}`}
+          aria-label={menuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={menuOpen}
+          onClick={() => setMenuOpen((open) => !open)}
+        >
+          <span />
+          <span />
+          <span />
+        </button>
+
+        <nav className={`site-nav ${menuOpen ? 'open' : ''}`} aria-label="Primary navigation">
+          <NavLink to="/" end onClick={() => setMenuOpen(false)}>
+            Home
+          </NavLink>
+          <NavLink to="/report" onClick={() => setMenuOpen(false)}>
+            Report
+          </NavLink>
+          <NavLink to="/reports" onClick={() => setMenuOpen(false)}>
+            Cases
+          </NavLink>
+          <NavLink to="/help" onClick={() => setMenuOpen(false)}>
+            Help
+          </NavLink>
+          <NavLink to="/admin/login" onClick={() => setMenuOpen(false)}>
+            Portal
+          </NavLink>
         </nav>
       </header>
 
